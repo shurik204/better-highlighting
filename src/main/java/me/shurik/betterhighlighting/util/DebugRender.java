@@ -14,7 +14,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.EditBox;
-import net.minecraft.commands.SharedSuggestionProvider;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
 import org.eclipse.tm4e.core.grammar.IToken;
@@ -31,7 +30,9 @@ public class DebugRender {
         return InputConstantsAccessor.compat$isKeyDown(Minecraft.getInstance().getWindow(), key.getValue());
     }
 
-    public static boolean renderScopes(GuiGraphicsExtractor guiGraphics, int mouseX, int mouseY, EditBox input, @Nullable ParseResults<SharedSuggestionProvider> parseResults) {
+//    public static boolean renderScopes()
+
+    public static boolean renderScopes(GuiGraphicsExtractor guiGraphics, EditBox input, @Nullable ParseResults<?> parseResults) {
         if (parseResults != null && isKeyDown(debugKey)) {
             ITokenizeLineResult<IToken[]> tokenizationResult = ((HighlightTokensAccessor) parseResults).highlight$getTokenizationResult();
             String padded = input.getValue() + " ";

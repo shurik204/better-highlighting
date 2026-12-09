@@ -28,6 +28,11 @@ public abstract class GuiGraphicsExtractorMixin implements TooltipRenderingCompa
 
     @Unique
     public void tooltip(final Font font, final List<ClientTooltipComponent> lines, final int xo, final int yo, final ClientTooltipPositioner positioner, final @Nullable Identifier style) {
-        ((GuiGraphicsExtractor) (Object) this).tooltip(font, lines, xo, yo, positioner, style, false);
+        this.tooltip(font, lines, xo, yo, positioner, style, false);
+    }
+
+    @Unique
+    public void tooltip(final Font font, final List<ClientTooltipComponent> lines, final int xo, final int yo, final ClientTooltipPositioner positioner, final @Nullable Identifier style, boolean $1) {
+        ((GuiGraphicsExtractor) (Object) this).tooltip(font, lines, xo, yo, positioner, style, 0);
     }
 }

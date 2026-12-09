@@ -9,25 +9,18 @@ import me.shurik.betterhighlighting.util.CompatUtils;
 import me.shurik.betterhighlighting.util.access.ResourceManagerCompat;
 import net.fabricmc.fabric.api.event.Event;
 import net.fabricmc.fabric.api.event.EventFactory;
-import net.fabricmc.fabric.api.resource.IdentifiableResourceReloadListener;
-import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.server.packs.resources.PreparableReloadListener;
-import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.server.packs.resources.ResourceManager;
 import net.minecraft.util.profiling.ProfilerFiller;
-import org.eclipse.jdt.annotation.NonNullByDefault;
+import org.jspecify.annotations.NullMarked;
 
-import javax.annotation.ParametersAreNonnullByDefault;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Executor;
-import java.util.function.BiFunction;
-import java.util.function.Function;
 
-@ParametersAreNonnullByDefault
-@NonNullByDefault
+@NullMarked
 public class TextMateResourceLoaderImpl implements PreparableReloadListener, TextMateResourceLoader {
     public static final TextMateResourceLoaderImpl INSTANCE = new TextMateResourceLoaderImpl();
 

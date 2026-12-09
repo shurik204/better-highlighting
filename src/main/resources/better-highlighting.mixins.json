@@ -12,6 +12,8 @@
     "ParseResultsMixin",
     "StyleMixin",
     "TextColorAccessor",
+    "compat.CommandSuggestionsVersionedMixin",
+    "compat.CommandSuggestionsPre26_4VersionedMixin",
     "compat.InputConstantsAccessor",
     "compat.InputConstantsMixin",
     "compat.ResourceManagerMixin",
@@ -20,5 +22,6 @@
   ],
   "injectors": {
     "defaultRequire": 1
-  }
+  },
+  "plugin": "me.shurik.betterhighlighting.util.VersionedMixinPlugin"
 }
